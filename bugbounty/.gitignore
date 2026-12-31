@@ -1,0 +1,17 @@
+# Never commit anything sensitive or target-derived
+*.env
+*secret*
+*token*
+*cookie*
+creds*
+*.key
+*.pem
+
+# Raw tooling output / loot stays local
+recon/raw/
+loot/
+*.burp
+*.sqlite
+nuclei-*.txt
+*-scan.txt
+*.har
